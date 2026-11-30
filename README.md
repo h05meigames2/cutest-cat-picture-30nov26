@@ -1,8 +1,8 @@
 # Cutest Cat Picture Showdown
 
-[![make.fun](https://make.fun/api/badge?bounty=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
-[![make.fun](https://make.fun/api/badge?bounty=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429&label=entries)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
-[![make.fun](https://make.fun/api/badge?bounty=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429&label=prize)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
+[![make.fun · u-mfnakmal-cutest-cat-picture-showdown-f9f5e429](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
+[![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/h05meigames2/cutest-cat-picture-30nov26/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
+[![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/h05meigames2/cutest-cat-picture-30nov26/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 
 Entry for the [Cutest Cat Picture Showdown](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429) bounty on make.fun ($2 USDC).
 
